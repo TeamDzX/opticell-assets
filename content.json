@@ -1,7 +1,48 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-04T16:21:49Z",
+  "generatedAt": "2026-12-05T16:32:49Z",
   "editions": [
+    {
+      "id": "2026-12-05",
+      "kind": "workshop",
+      "label": "from the workshop",
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "expiresAt": "2026-12-15T00:00:00Z",
+      "dateline": "5 December 2026",
+      "intro": "Three Opticell apps have had quiet, useful updates since the last time we wrote here.",
+      "items": [
+        {
+          "app": "My Business Portal",
+          "version": "2.1.1",
+          "date": "2026-12-05",
+          "url": "https://apps.apple.com/gb/app/my-business-portal/id6764413164?uo=4",
+          "body": "My Business Portal now has a Company page. Tap the tile to see all your business details in one place and share them as a contact card or a logo'd PDF. Your tax references stay private."
+        },
+        {
+          "app": "WalkFindr",
+          "version": "2.7",
+          "date": "2026-12-04",
+          "url": "https://apps.apple.com/gb/app/walkfindr/id6760369032?uo=4",
+          "body": "WalkFindr is faster and its loops are better judged across every direction. Walks route by surface and gradient from the start, interrupted walks can be saved and recovered, and distance readings are cleaner."
+        },
+        {
+          "app": "Project Manager",
+          "version": "6.2",
+          "date": "2026-12-04",
+          "url": "https://apps.apple.com/gb/app/project-manager-workflow/id6761440692?uo=4",
+          "body": "Project Manager puts Allow, Allow Until and Refuse on each row in the AI Register. OptiCensus suggests an answer with its reason, but nothing is decided until you tap, and you can act on several at once."
+        }
+      ],
+      "principles": {
+        "free": "Every Opticell app is free to download. You can install our software and test it on your own device without providing any card details or committing to a purchase. This allows you to judge the utility of the tool before deciding to unlock its full features.",
+        "upgrades": "You can choose between an ultra-affordable subscription or a one-time lifetime unlock. Both options are entirely opt-in. Subscriptions can be managed or cancelled at any time through your Apple or Google account settings.",
+        "pricing": "We believe you should know the cost before you commit. Every price is clearly visible on the App Store and Google Play product pages before installation. We also show all costs within the app itself, with no hidden fees or fine print.",
+        "privacy": "Privacy is our default setting. We do not use analytics to track your usage, nor do we sell information to advertisers or data brokers. Your data stays on your device where it belongs.",
+        "ads": "Our apps contain no banners, interstitials, or sponsored content. Advertisements compete for your attention and create an incentive for apps to harvest user data. We avoid this model entirely to keep our software focused and clean.",
+        "partnership": "Where our apps use AI, the technology is designed to extend human capability rather than replace human judgement. The software acts as a tool to assist your workflow, ensuring that you always remain in control of the final outcome.",
+        "audience": "Our catalogue provides tools for both personal use and professional environments on the same terms. Whether you are using DrawPad for creative work or My Business Portal for organisation, you receive the same honest service."
+      }
+    },
     {
       "id": "2026-12-04",
       "kind": "workshop",
@@ -124,47 +165,6 @@
         "partnership": "Where our apps use AI, the technology is designed to extend human capability rather than replace human judgement. The software acts as a tool to assist your workflow, ensuring that you always remain in control of the final outcome.",
         "audience": "Our catalogue provides tools for both personal use and professional environments on the same terms. Whether you are using DrawPad for creative work or My Business Portal for organisation, you receive the same honest service."
       }
-    },
-    {
-      "id": "2026-11-30",
-      "kind": "workshop",
-      "label": "from the workshop",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "expiresAt": "2026-12-10T00:00:00Z",
-      "dateline": "30 November 2026",
-      "intro": "Three Opticell apps were updated recently, bringing decisions to your phone, everyday browser tools and refreshed Chinese lessons.",
-      "items": [
-        {
-          "app": "Project Manager",
-          "version": "6.1",
-          "date": "2026-11-30",
-          "url": "https://apps.apple.com/gb/app/project-manager-workflow/id6761440692?uo=4",
-          "body": "Project Manager now lets you answer OptiCensus tasks from your phone. Decide in one tap and the task closes. The AI Register shows every AI found, Mac by Mac, grouped by decision."
-        },
-        {
-          "app": "MyLLM",
-          "version": "6.9.1",
-          "date": "2026-11-30",
-          "url": "https://apps.apple.com/gb/app/myllm-local-ai-agent/id6760704297?uo=4",
-          "body": "MyLLM gains everyday browser tools: reopen closed tabs, device-kept history you can search or describe, bookmarks with import from Safari, Chrome or Firefox, and a smarter address bar."
-        },
-        {
-          "app": "Hanyu",
-          "version": "3.5.3",
-          "date": "2026-11-30",
-          "url": "https://apps.apple.com/gb/app/hanyu-learn-chinese-mandarin/id6760541929?uo=4",
-          "body": "Hanyu has seven Learn sections reviewed. New opposites shown side by side with example sentences, cards now say when a word fits people or things, and the quiz never offers the word itself."
-        }
-      ],
-      "principles": {
-        "free": "Every Opticell app is free to download. You can install our software and test it on your own device without providing any card details or committing to a purchase. This allows you to judge the utility of the tool before deciding to unlock its full features.",
-        "upgrades": "You can choose between an ultra-affordable subscription or a one-time lifetime unlock. Both options are entirely opt-in. Subscriptions can be managed or cancelled at any time through your Apple or Google account settings.",
-        "pricing": "We believe you should know the cost before you commit. Every price is clearly visible on the App Store and Google Play product pages before installation. We also show all costs within the app itself, with no hidden fees or fine print.",
-        "privacy": "Privacy is our default setting. We do not use analytics to track your usage, nor do we sell information to advertisers or data brokers. Your data stays on your device where it belongs.",
-        "ads": "Our apps contain no banners, interstitials, or sponsored content. Advertisements compete for your attention and create an incentive for apps to harvest user data. We avoid this model entirely to keep our software focused and clean.",
-        "partnership": "Where our apps use AI, the technology is designed to extend human capability rather than replace human judgement. The software acts as a tool to assist your workflow, ensuring that you always remain in control of the final outcome.",
-        "audience": "Our catalogue provides tools for both personal use and professional environments on the same terms. Whether you are using DrawPad for creative work or My Business Portal for organisation, you receive the same honest service."
-      }
     }
   ],
   "repos": {
@@ -183,7 +183,7 @@
             "description": "Run your own private AI backend on Mac/PC and connect MyLLM in one tap over trusted HTTPS (Tailscale). The free onramp to the paid iOS app.",
             "language": "Rust",
             "stars": 4,
-            "pushedAt": "2026-10-24",
+            "pushedAt": "2026-12-04",
             "url": "https://github.com/TeamDzX/myllm-connect"
           },
           {
@@ -215,7 +215,7 @@
             "description": "Catalogue and editorial content for the E-Grid motorsport companion app — channels, track guides, driver bios, team profiles and broadcast listings. Fetched at runtime so corrections ship without an App Store submission.",
             "language": "Python",
             "stars": 0,
-            "pushedAt": "2026-12-03",
+            "pushedAt": "2026-12-05",
             "url": "https://github.com/TeamDzX/egrid-content"
           },
           {
@@ -223,7 +223,7 @@
             "description": "Free over-the-air content packs for the Hanyu iOS app — characters, compound words, sentences and bespoke lessons, shipped without an App Store submission.",
             "language": "Python",
             "stars": 0,
-            "pushedAt": "2026-11-26",
+            "pushedAt": "2026-12-05",
             "url": "https://github.com/TeamDzX/hanyu-packs"
           },
           {
@@ -251,20 +251,20 @@
         "compact": true,
         "items": [
           {
-            "name": "myllm-assets",
-            "description": "Generated visual assets for the MyLLM site and marketplace (banners, art). Hot-linked via raw.githubusercontent.",
-            "language": "HTML",
-            "stars": 0,
-            "pushedAt": "2026-12-03",
-            "url": "https://github.com/TeamDzX/myllm-assets"
-          },
-          {
             "name": "opticell-assets",
             "description": "Generated visual assets for the Opticell marketing site (home page hero & section art). Hot-linked via raw.githubusercontent.",
             "language": "Python",
             "stars": 0,
-            "pushedAt": "2026-12-02",
+            "pushedAt": "2026-12-04",
             "url": "https://github.com/TeamDzX/opticell-assets"
+          },
+          {
+            "name": "myllm-assets",
+            "description": "Generated visual assets for the MyLLM site and marketplace (banners, art). Hot-linked via raw.githubusercontent.",
+            "language": "HTML",
+            "stars": 0,
+            "pushedAt": "2026-12-04",
+            "url": "https://github.com/TeamDzX/myllm-assets"
           },
           {
             "name": "cmp-assets",
