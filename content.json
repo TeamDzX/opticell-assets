@@ -1,7 +1,48 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-09T22:43:16Z",
+  "generatedAt": "2026-12-11T00:35:42Z",
   "editions": [
+    {
+      "id": "2026-12-11",
+      "kind": "workshop",
+      "label": "from the workshop",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "expiresAt": "2026-12-21T00:00:00Z",
+      "dateline": "11 December 2026",
+      "intro": "Three apps went to the App Store this week, each quietly doing more of what you already use it for.",
+      "items": [
+        {
+          "app": "MyLLM",
+          "version": "6.9.7",
+          "date": "2026-12-09",
+          "url": "https://apps.apple.com/gb/app/myllm-local-ai-agent/id6760704297?uo=4",
+          "body": "MyLLM: OptiWeb now browses in quiet tabs when it is not open. Your front tab and history are untouched, pages load faster, and your sign-ins still work."
+        },
+        {
+          "app": "My Business Portal",
+          "version": "2.1.3",
+          "date": "2026-12-09",
+          "url": "https://apps.apple.com/gb/app/my-business-portal/id6764413164?uo=4",
+          "body": "My Business Portal: clear money questions now return the figure even when Apple Intelligence declines, and sales receipts from App Store, Google Play, Stripe and Other are matched by name."
+        },
+        {
+          "app": "E-Grid",
+          "version": "3.4",
+          "date": "2026-12-08",
+          "url": "https://apps.apple.com/gb/app/e-grid/id6761284626?uo=4",
+          "body": "E-Grid: any league table can be switched to Projected for expected finish and chances of title or relegation. Club pages show squads and injuries, players their season so far."
+        }
+      ],
+      "principles": {
+        "free": "Every Opticell app is free to download. You can install our software and test it on your own device without providing any card details or committing to a purchase. This allows you to judge the utility of the tool before deciding to unlock its full features.",
+        "upgrades": "You can choose between an ultra-affordable subscription or a one-time lifetime unlock. Both options are entirely opt-in. Subscriptions can be managed or cancelled at any time through your Apple or Google account settings.",
+        "pricing": "We believe you should know the cost before you commit. Every price is clearly visible on the App Store and Google Play product pages before installation. We also show all costs within the app itself, with no hidden fees or fine print.",
+        "privacy": "Privacy is our default setting. We do not use analytics to track your usage, nor do we sell information to advertisers or data brokers. Your data stays on your device where it belongs.",
+        "ads": "Our apps contain no banners, interstitials, or sponsored content. Advertisements compete for your attention and create an incentive for apps to harvest user data. We avoid this model entirely to keep our software focused and clean.",
+        "partnership": "Where our apps use AI, the technology is designed to extend human capability rather than replace human judgement. The software acts as a tool to assist your workflow, ensuring that you always remain in control of the final outcome.",
+        "audience": "Our catalogue provides tools for both personal use and professional environments on the same terms. Whether you are using DrawPad for creative work or My Business Portal for organisation, you receive the same honest service."
+      }
+    },
     {
       "id": "2026-12-09",
       "kind": "workshop",
@@ -124,47 +165,6 @@
         "partnership": "Where our apps use AI, the technology is designed to extend human capability rather than replace human judgement. The software acts as a tool to assist your workflow, ensuring that you always remain in control of the final outcome.",
         "audience": "Our catalogue provides tools for both personal use and professional environments on the same terms. Whether you are using DrawPad for creative work or My Business Portal for organisation, you receive the same honest service."
       }
-    },
-    {
-      "id": "2026-12-06",
-      "kind": "workshop",
-      "label": "from the workshop",
-      "publishedAt": "2026-12-06T00:00:00Z",
-      "expiresAt": "2026-12-16T00:00:00Z",
-      "dateline": "6 December 2026",
-      "intro": "Three of our apps were updated on the App Store in early December, with changes to dates, walks and AI reviews.",
-      "items": [
-        {
-          "app": "My Business Portal",
-          "version": "2.1.2",
-          "date": "2026-12-06",
-          "url": "https://apps.apple.com/gb/app/my-business-portal/id6764413164?uo=4",
-          "body": "My Business Portal now shows VAT, payroll, receipts and reports in the date format you chose. Quick actions sit side by side on iPhone, and the free-trial banner takes less space."
-        },
-        {
-          "app": "WalkFindr",
-          "version": "2.7",
-          "date": "2026-12-04",
-          "url": "https://apps.apple.com/gb/app/walkfindr/id6760369032?uo=4",
-          "body": "WalkFindr routes loops faster and picks the best one across every direction. Walks can be saved or recovered if stopped early, and distance and climb are more accurate after GPS wobble is filtered out."
-        },
-        {
-          "app": "Project Manager",
-          "version": "6.2",
-          "date": "2026-12-04",
-          "url": "https://apps.apple.com/gb/app/project-manager-workflow/id6761440692?uo=4",
-          "body": "Project Manager puts Allow, Allow Until and Refuse on each row so you review without opening tasks. OptiCensus can suggest an answer, nothing is decided until you tap, and several rows can be handled at once."
-        }
-      ],
-      "principles": {
-        "free": "Every Opticell app is free to download. You can install our software and test it on your own device without providing any card details or committing to a purchase. This allows you to judge the utility of the tool before deciding to unlock its full features.",
-        "upgrades": "You can choose between an ultra-affordable subscription or a one-time lifetime unlock. Both options are entirely opt-in. Subscriptions can be managed or cancelled at any time through your Apple or Google account settings.",
-        "pricing": "We believe you should know the cost before you commit. Every price is clearly visible on the App Store and Google Play product pages before installation. We also show all costs within the app itself, with no hidden fees or fine print.",
-        "privacy": "Privacy is our default setting. We do not use analytics to track your usage, nor do we sell information to advertisers or data brokers. Your data stays on your device where it belongs.",
-        "ads": "Our apps contain no banners, interstitials, or sponsored content. Advertisements compete for your attention and create an incentive for apps to harvest user data. We avoid this model entirely to keep our software focused and clean.",
-        "partnership": "Where our apps use AI, the technology is designed to extend human capability rather than replace human judgement. The software acts as a tool to assist your workflow, ensuring that you always remain in control of the final outcome.",
-        "audience": "Our catalogue provides tools for both personal use and professional environments on the same terms. Whether you are using DrawPad for creative work or My Business Portal for organisation, you receive the same honest service."
-      }
     }
   ],
   "repos": {
@@ -215,7 +215,7 @@
             "description": "Catalogue and editorial content for the E-Grid motorsport companion app — channels, track guides, driver bios, team profiles and broadcast listings. Fetched at runtime so corrections ship without an App Store submission.",
             "language": "Python",
             "stars": 0,
-            "pushedAt": "2026-12-09",
+            "pushedAt": "2026-12-11",
             "url": "https://github.com/TeamDzX/egrid-content"
           },
           {
@@ -255,7 +255,7 @@
             "description": "Generated visual assets for the Opticell marketing site (home page hero & section art). Hot-linked via raw.githubusercontent.",
             "language": "Python",
             "stars": 0,
-            "pushedAt": "2026-12-08",
+            "pushedAt": "2026-12-09",
             "url": "https://github.com/TeamDzX/opticell-assets"
           },
           {
