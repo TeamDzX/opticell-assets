@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T00:46:01Z",
+  "generatedAt": "2026-12-12T23:19:28Z",
   "editions": [
     {
       "id": "2026-12-12",
@@ -9,28 +9,28 @@
       "publishedAt": "2026-12-12T00:00:00Z",
       "expiresAt": "2026-12-22T00:00:00Z",
       "dateline": "12 December 2026",
-      "intro": "Three of our apps have had quiet but useful changes over the past few weeks.",
+      "intro": "Three of our apps have had small updates this month, each fixing something real.",
       "items": [
+        {
+          "app": "MyLLM",
+          "version": "6.9.8",
+          "date": "2026-12-12",
+          "url": "https://apps.apple.com/gb/app/myllm-local-ai-agent/id6760704297?uo=4",
+          "body": "MyLLM can now make a proper PDF from a report, list or notes, with headings, lists and tables. It also turns voice recordings into text for minutes or summaries, and can read image files when your model allows it."
+        },
         {
           "app": "DrawPad",
           "version": "3.0",
           "date": "2026-12-11",
           "url": "https://apps.apple.com/gb/app/drawpad/id6760317949?uo=4",
-          "body": "DrawPad 3.0 puts your colour and eraser either side of the tools button for a single-tap swap. The Tools sheet now groups colours, brushes and symmetry into clear cards with a live preview that no longer covers your drawing on iPad."
-        },
-        {
-          "app": "MyLLM",
-          "version": "6.9.7",
-          "date": "2026-12-09",
-          "url": "https://apps.apple.com/gb/app/myllm-local-ai-agent/id6760704297?uo=4",
-          "body": "MyLLM's new quiet browsing in OptiWeb opens its own hidden tabs when you ask in chat, so your front tab stays as it was. These pages skip images, video and fonts to load faster, use your existing sign-ins, and close shortly after you are done."
+          "body": "DrawPad's new quick dock puts colour and eraser either side of the tools button, so switching is one tap. The Tools sheet now groups its options into clear cards with a live preview, and saved pictures match your canvas exactly."
         },
         {
           "app": "My Business Portal",
           "version": "2.1.3",
           "date": "2026-12-09",
           "url": "https://apps.apple.com/gb/app/my-business-portal/id6764413164?uo=4",
-          "body": "My Business Portal now reads simple money questions itself, so income, spending, profit, unpaid and overdue queries return a figure even when Apple Intelligence declines. Sales receipts from the App Store, Google Play, Stripe and your own sources are matched by name."
+          "body": "My Business Portal now answers clear money questions itself, even when Apple Intelligence declines. Sales receipts from the App Store, Google Play, Stripe and Other sources are matched by name so figures come back reliably."
         }
       ],
       "principles": {
