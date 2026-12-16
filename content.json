@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-16T03:07:20Z",
+  "generatedAt": "2026-12-16T18:19:11Z",
   "editions": [
     {
       "id": "2026-12-16",
@@ -9,28 +9,28 @@
       "publishedAt": "2026-12-16T00:00:00Z",
       "expiresAt": "2026-12-26T00:00:00Z",
       "dateline": "16 December 2026",
-      "intro": "Three apps reached the App Store in mid-December, each with changes aimed at how they feel day to day.",
+      "intro": "Three of our apps got small updates this week, each fixing something a real user would have noticed.",
       "items": [
+        {
+          "app": "MyLLM",
+          "version": "7.0.4",
+          "date": "2026-12-16",
+          "url": "https://apps.apple.com/gb/app/myllm-local-ai-agent/id6760704297?uo=4",
+          "body": "MyLLM now draws what a model writes as HTML inside JSON, instead of leaving it as a block of code. Matrices also come out as grids with brackets, not run-together digits."
+        },
+        {
+          "app": "E-Grid",
+          "version": "3.5",
+          "date": "2026-12-16",
+          "url": "https://apps.apple.com/gb/app/e-grid/id6761284626?uo=4",
+          "body": "E-Grid opens on today: what is on now, what comes up this week and what has just finished. The Live tab keeps a running score ticker, and you can drag across the standings to compare teams."
+        },
         {
           "app": "Project Manager",
           "version": "6.3.3",
           "date": "2026-12-15",
           "url": "https://apps.apple.com/gb/app/project-manager-workflow/id6761440692?uo=4",
-          "body": "Project Manager now swipes between screens and switches from the tab bar without stuttering on iPhone and iPad. Swiping follows your own tab order, and the Gantt, Documents and Dashboard screens are much faster with large libraries."
-        },
-        {
-          "app": "MyLLM",
-          "version": "7.0.3",
-          "date": "2026-12-15",
-          "url": "https://apps.apple.com/gb/app/myllm-local-ai-agent/id6760704297?uo=4",
-          "body": "MyLLM now tells you plainly which tools a model really has instead of guessing. Typing / lists only what your model can use, picked tools send straight away, and tools that ask before acting still ask."
-        },
-        {
-          "app": "DrawPad",
-          "version": "3.0",
-          "date": "2026-12-11",
-          "url": "https://apps.apple.com/gb/app/drawpad/id6760317949?uo=4",
-          "body": "DrawPad's quick dock puts colour and eraser either side of the tools button for a single-tap swap. The Tools sheet is grouped into clear cards with bigger buttons and a live preview, and saved pictures now match your canvas exactly."
+          "body": "Project Manager no longer stutters when swiping between screens or switching tabs. Swiping follows your own tab order, and the Gantt, Documents and Dashboard screens are much faster with large libraries."
         }
       ],
       "principles": {
@@ -251,20 +251,20 @@
         "compact": true,
         "items": [
           {
+            "name": "opticell-assets",
+            "description": "Generated visual assets for the Opticell marketing site (home page hero & section art). Hot-linked via raw.githubusercontent.",
+            "language": "Python",
+            "stars": 0,
+            "pushedAt": "2026-12-16",
+            "url": "https://github.com/TeamDzX/opticell-assets"
+          },
+          {
             "name": "myllm-assets",
             "description": "Generated visual assets for the MyLLM site and marketplace (banners, art). Hot-linked via raw.githubusercontent.",
             "language": "HTML",
             "stars": 0,
             "pushedAt": "2026-12-15",
             "url": "https://github.com/TeamDzX/myllm-assets"
-          },
-          {
-            "name": "opticell-assets",
-            "description": "Generated visual assets for the Opticell marketing site (home page hero & section art). Hot-linked via raw.githubusercontent.",
-            "language": "Python",
-            "stars": 0,
-            "pushedAt": "2026-12-15",
-            "url": "https://github.com/TeamDzX/opticell-assets"
           },
           {
             "name": "htmleditor-assets",
