@@ -1,7 +1,48 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T14:19:42Z",
+  "generatedAt": "2026-12-19T13:31:22Z",
   "editions": [
+    {
+      "id": "2026-12-19",
+      "kind": "workshop",
+      "label": "from the workshop",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "expiresAt": "2026-12-29T00:00:00Z",
+      "dateline": "19 December 2026",
+      "intro": "Three Opticell apps have had quiet but useful updates over the past few days.",
+      "items": [
+        {
+          "app": "My Business Portal",
+          "version": "2.4",
+          "date": "2026-12-19",
+          "url": "https://apps.apple.com/gb/app/my-business-portal/id6764413164?uo=4",
+          "body": "My Business Portal now backs your books and receipt photos to iCloud Drive automatically, every day and after changes. The last 30 days are kept in Files, restore takes a few taps, and there is no longer a 5 MB storage limit."
+        },
+        {
+          "app": "IP Dashboard",
+          "version": "2.1",
+          "date": "2026-12-19",
+          "url": "https://apps.apple.com/gb/app/ip-dashboard/id6768293183?uo=4",
+          "body": "IP Dashboard shows where each deadline came from and the working day it moves to on weekends or holidays. You can record renewal fees and payment references, check hand-entered deadlines with a second person, and export the docket to CSV."
+        },
+        {
+          "app": "MyLLM",
+          "version": "7.1.1",
+          "date": "2026-12-18",
+          "url": "https://apps.apple.com/gb/app/myllm-local-ai-agent/id6760704297?uo=4",
+          "body": "MyLLM adds temporary chats that are not saved or synced and vanish when you leave. It can delete unused chats after a day, week or month, and fixes iCloud sync so deleted chats no longer return on other devices."
+        }
+      ],
+      "principles": {
+        "free": "Every Opticell app is free to download. You can install our software and test it on your own device without providing any card details or committing to a purchase. This allows you to judge the utility of the tool before deciding to unlock its full features.",
+        "upgrades": "You can choose between an ultra-affordable subscription or a one-time lifetime unlock. Both options are entirely opt-in. Subscriptions can be managed or cancelled at any time through your Apple or Google account settings.",
+        "pricing": "We believe you should know the cost before you commit. Every price is clearly visible on the App Store and Google Play product pages before installation. We also show all costs within the app itself, with no hidden fees or fine print.",
+        "privacy": "Privacy is our default setting. We do not use analytics to track your usage, nor do we sell information to advertisers or data brokers. Your data stays on your device where it belongs.",
+        "ads": "Our apps contain no banners, interstitials, or sponsored content. Advertisements compete for your attention and create an incentive for apps to harvest user data. We avoid this model entirely to keep our software focused and clean.",
+        "partnership": "Where our apps use AI, the technology is designed to extend human capability rather than replace human judgement. The software acts as a tool to assist your workflow, ensuring that you always remain in control of the final outcome.",
+        "audience": "Our catalogue provides tools for both personal use and professional environments on the same terms. Whether you are using DrawPad for creative work or My Business Portal for organisation, you receive the same honest service."
+      }
+    },
     {
       "id": "2026-12-18",
       "kind": "workshop",
@@ -124,47 +165,6 @@
         "partnership": "Where our apps use AI, the technology is designed to extend human capability rather than replace human judgement. The software acts as a tool to assist your workflow, ensuring that you always remain in control of the final outcome.",
         "audience": "Our catalogue provides tools for both personal use and professional environments on the same terms. Whether you are using DrawPad for creative work or My Business Portal for organisation, you receive the same honest service."
       }
-    },
-    {
-      "id": "2026-12-15",
-      "kind": "workshop",
-      "label": "from the workshop",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "expiresAt": "2026-12-25T00:00:00Z",
-      "dateline": "15 December 2026",
-      "intro": "Three of our apps went to the App Store recently, each made a little smoother and more pleasant to use.",
-      "items": [
-        {
-          "app": "Project Manager",
-          "version": "6.3.3",
-          "date": "2026-12-15",
-          "url": "https://apps.apple.com/gb/app/project-manager-workflow/id6761440692?uo=4",
-          "body": "Project Manager now glides between screens without stuttering on iPhone and iPad. Swiping follows your tab bar order, and large libraries load much faster across all devices."
-        },
-        {
-          "app": "MyLLM",
-          "version": "7.0.2",
-          "date": "2026-12-15",
-          "url": "https://apps.apple.com/gb/app/myllm-local-ai-agent/id6760704297?uo=4",
-          "body": "MyLLM now sends photos to the online model you chose whenever it can read images, instead of dropping them silently. It tells you when a model cannot see the picture."
-        },
-        {
-          "app": "DrawPad",
-          "version": "3.0",
-          "date": "2026-12-11",
-          "url": "https://apps.apple.com/gb/app/drawpad/id6760317949?uo=4",
-          "body": "DrawPad gets a quick dock so colour and eraser sit beside the tools button, a tidier Tools sheet with bigger buttons, and saved pictures that now match your canvas exactly."
-        }
-      ],
-      "principles": {
-        "free": "Every Opticell app is free to download. You can install our software and test it on your own device without providing any card details or committing to a purchase. This allows you to judge the utility of the tool before deciding to unlock its full features.",
-        "upgrades": "You can choose between an ultra-affordable subscription or a one-time lifetime unlock. Both options are entirely opt-in. Subscriptions can be managed or cancelled at any time through your Apple or Google account settings.",
-        "pricing": "We believe you should know the cost before you commit. Every price is clearly visible on the App Store and Google Play product pages before installation. We also show all costs within the app itself, with no hidden fees or fine print.",
-        "privacy": "Privacy is our default setting. We do not use analytics to track your usage, nor do we sell information to advertisers or data brokers. Your data stays on your device where it belongs.",
-        "ads": "Our apps contain no banners, interstitials, or sponsored content. Advertisements compete for your attention and create an incentive for apps to harvest user data. We avoid this model entirely to keep our software focused and clean.",
-        "partnership": "Where our apps use AI, the technology is designed to extend human capability rather than replace human judgement. The software acts as a tool to assist your workflow, ensuring that you always remain in control of the final outcome.",
-        "audience": "Our catalogue provides tools for both personal use and professional environments on the same terms. Whether you are using DrawPad for creative work or My Business Portal for organisation, you receive the same honest service."
-      }
     }
   ],
   "repos": {
@@ -215,7 +215,7 @@
             "description": "Catalogue and editorial content for the E-Grid motorsport companion app — channels, track guides, driver bios, team profiles and broadcast listings. Fetched at runtime so corrections ship without an App Store submission.",
             "language": "Python",
             "stars": 0,
-            "pushedAt": "2026-12-18",
+            "pushedAt": "2026-12-19",
             "url": "https://github.com/TeamDzX/egrid-content"
           },
           {
@@ -251,11 +251,19 @@
         "compact": true,
         "items": [
           {
+            "name": "runfindr-assets",
+            "description": "Generated video/image assets for the RunFindr landing site (feature-card loop clips). Hot-linked via raw.githubusercontent.",
+            "language": "HTML",
+            "stars": 0,
+            "pushedAt": "2026-12-18",
+            "url": "https://github.com/TeamDzX/runfindr-assets"
+          },
+          {
             "name": "opticell-assets",
             "description": "Generated visual assets for the Opticell marketing site (home page hero & section art). Hot-linked via raw.githubusercontent.",
             "language": "Python",
             "stars": 0,
-            "pushedAt": "2026-12-17",
+            "pushedAt": "2026-12-18",
             "url": "https://github.com/TeamDzX/opticell-assets"
           },
           {
@@ -313,14 +321,6 @@
             "stars": 0,
             "pushedAt": "2026-07-19",
             "url": "https://github.com/TeamDzX/workflow-landing-assets"
-          },
-          {
-            "name": "runfindr-assets",
-            "description": "Generated video/image assets for the RunFindr landing site (feature-card loop clips). Hot-linked via raw.githubusercontent.",
-            "language": "HTML",
-            "stars": 0,
-            "pushedAt": "2026-07-10",
-            "url": "https://github.com/TeamDzX/runfindr-assets"
           },
           {
             "name": "drawpad-landing",
