@@ -1,7 +1,48 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-25T15:06:48Z",
+  "generatedAt": "2026-12-26T14:25:18Z",
   "editions": [
+    {
+      "id": "2026-12-26",
+      "kind": "workshop",
+      "label": "from the workshop",
+      "publishedAt": "2026-12-26T00:00:00Z",
+      "expiresAt": "2027-01-05T00:00:00Z",
+      "dateline": "26 December 2026",
+      "intro": "Three apps reached the App Store this week, each with changes made to feel less fiddly in daily use.",
+      "items": [
+        {
+          "app": "MyLLM",
+          "version": "7.2.2",
+          "date": "2026-12-22",
+          "url": "https://apps.apple.com/gb/app/myllm-local-ai-agent/id6760704297?uo=4",
+          "body": "MyLLM now spends less on messages about apps and charts. It reads a feature's full details only when an app needs them, and ignores tools your device lacks."
+        },
+        {
+          "app": "DrawPad",
+          "version": "2.1",
+          "date": "2026-12-22",
+          "url": "https://apps.apple.com/gb/app/drawpad-sketch-to-3d-print/id6762198897?uo=4",
+          "body": "DrawPad can turn a photo or scanned drawing into a keychain, badge, cookie cutter or stamp ready to print. You see it at real size as you edit the style and thickness."
+        },
+        {
+          "app": "RunFindr",
+          "version": "2.2",
+          "date": "2026-12-21",
+          "url": "https://apps.apple.com/gb/app/runfindr/id6765964909?uo=4",
+          "body": "RunFindr now puts your route on your wrist. Send any run to an Apple Watch for distance, pace, heart rate and taps before each turn, with runs landing back in your history."
+        }
+      ],
+      "principles": {
+        "free": "Every Opticell app is free to download. You can install our software and test it on your own device without providing any card details or committing to a purchase. This allows you to judge the utility of the tool before deciding to unlock its full features.",
+        "upgrades": "You can choose between an ultra-affordable subscription or a one-time lifetime unlock. Both options are entirely opt-in. Subscriptions can be managed or cancelled at any time through your Apple or Google account settings.",
+        "pricing": "We believe you should know the cost before you commit. Every price is clearly visible on the App Store and Google Play product pages before installation. We also show all costs within the app itself, with no hidden fees or fine print.",
+        "privacy": "Privacy is our default setting. We do not use analytics to track your usage, nor do we sell information to advertisers or data brokers. Your data stays on your device where it belongs.",
+        "ads": "Our apps contain no banners, interstitials, or sponsored content. Advertisements compete for your attention and create an incentive for apps to harvest user data. We avoid this model entirely to keep our software focused and clean.",
+        "partnership": "Where our apps use AI, the technology is designed to extend human capability rather than replace human judgement. The software acts as a tool to assist your workflow, ensuring that you always remain in control of the final outcome.",
+        "audience": "Our catalogue provides tools for both personal use and professional environments on the same terms. Whether you are using DrawPad for creative work or My Business Portal for organisation, you receive the same honest service."
+      }
+    },
     {
       "id": "2026-12-25",
       "kind": "workshop",
@@ -124,47 +165,6 @@
         "partnership": "Where our apps use AI, the technology is designed to extend human capability rather than replace human judgement. The software acts as a tool to assist your workflow, ensuring that you always remain in control of the final outcome.",
         "audience": "Our catalogue provides tools for both personal use and professional environments on the same terms. Whether you are using DrawPad for creative work or My Business Portal for organisation, you receive the same honest service."
       }
-    },
-    {
-      "id": "2026-12-22",
-      "kind": "workshop",
-      "label": "from the workshop",
-      "publishedAt": "2026-12-22T00:00:00Z",
-      "expiresAt": "2027-01-01T00:00:00Z",
-      "dateline": "22 December 2026",
-      "intro": "Three Opticell apps were updated on the App Store in late December, bringing Apple Watch support to RunFindr, desktop controls to MyLLM and automatic backups to My Business Portal.",
-      "items": [
-        {
-          "app": "RunFindr",
-          "version": "2.2",
-          "date": "2026-12-21",
-          "url": "https://apps.apple.com/gb/app/runfindr/id6765964909?uo=4",
-          "body": "RunFindr now runs from your Apple Watch without your phone. Send a route to your wrist for distance, pace, heart rate and a map, with a tap before each turn and spoken directions over your music."
-        },
-        {
-          "app": "MyLLM",
-          "version": "7.2.1",
-          "date": "2026-12-21",
-          "url": "https://apps.apple.com/gb/app/myllm-local-ai-agent/id6760704297?uo=4",
-          "body": "MyLLM gains System Settings for the desktop: wallpaper, dock, top bar, windows, hot corners and keyboard shortcuts in one window. New 4K wallpapers and windows that reopen where you left them."
-        },
-        {
-          "app": "My Business Portal",
-          "version": "2.4",
-          "date": "2026-12-19",
-          "url": "https://apps.apple.com/gb/app/my-business-portal/id6764413164?uo=4",
-          "body": "My Business Portal now backs your books and receipt photos to iCloud Drive automatically, daily and after changes, keeping the last 30 days. Records also move to the app's own storage with no size limit."
-        }
-      ],
-      "principles": {
-        "free": "Every Opticell app is free to download. You can install our software and test it on your own device without providing any card details or committing to a purchase. This allows you to judge the utility of the tool before deciding to unlock its full features.",
-        "upgrades": "You can choose between an ultra-affordable subscription or a one-time lifetime unlock. Both options are entirely opt-in. Subscriptions can be managed or cancelled at any time through your Apple or Google account settings.",
-        "pricing": "We believe you should know the cost before you commit. Every price is clearly visible on the App Store and Google Play product pages before installation. We also show all costs within the app itself, with no hidden fees or fine print.",
-        "privacy": "Privacy is our default setting. We do not use analytics to track your usage, nor do we sell information to advertisers or data brokers. Your data stays on your device where it belongs.",
-        "ads": "Our apps contain no banners, interstitials, or sponsored content. Advertisements compete for your attention and create an incentive for apps to harvest user data. We avoid this model entirely to keep our software focused and clean.",
-        "partnership": "Where our apps use AI, the technology is designed to extend human capability rather than replace human judgement. The software acts as a tool to assist your workflow, ensuring that you always remain in control of the final outcome.",
-        "audience": "Our catalogue provides tools for both personal use and professional environments on the same terms. Whether you are using DrawPad for creative work or My Business Portal for organisation, you receive the same honest service."
-      }
     }
   ],
   "repos": {
@@ -215,7 +215,7 @@
             "description": "Catalogue and editorial content for the E-Grid motorsport companion app — channels, track guides, driver bios, team profiles and broadcast listings. Fetched at runtime so corrections ship without an App Store submission.",
             "language": "Python",
             "stars": 0,
-            "pushedAt": "2026-12-25",
+            "pushedAt": "2026-12-26",
             "url": "https://github.com/TeamDzX/egrid-content"
           },
           {
@@ -223,7 +223,7 @@
             "description": "Free over-the-air content packs for the Hanyu iOS app — characters, compound words, sentences and bespoke lessons, shipped without an App Store submission.",
             "language": "Python",
             "stars": 0,
-            "pushedAt": "2026-12-16",
+            "pushedAt": "2026-12-26",
             "url": "https://github.com/TeamDzX/hanyu-packs"
           },
           {
@@ -251,11 +251,19 @@
         "compact": true,
         "items": [
           {
+            "name": "myllm-assets",
+            "description": "Generated visual assets for the MyLLM site and marketplace (banners, art). Hot-linked via raw.githubusercontent.",
+            "language": "HTML",
+            "stars": 0,
+            "pushedAt": "2026-12-26",
+            "url": "https://github.com/TeamDzX/myllm-assets"
+          },
+          {
             "name": "opticell-assets",
             "description": "Generated visual assets for the Opticell marketing site (home page hero & section art). Hot-linked via raw.githubusercontent.",
             "language": "Python",
             "stars": 0,
-            "pushedAt": "2026-12-24",
+            "pushedAt": "2026-12-25",
             "url": "https://github.com/TeamDzX/opticell-assets"
           },
           {
@@ -265,14 +273,6 @@
             "stars": 0,
             "pushedAt": "2026-12-21",
             "url": "https://github.com/TeamDzX/drawpad-assets"
-          },
-          {
-            "name": "myllm-assets",
-            "description": "Generated visual assets for the MyLLM site and marketplace (banners, art). Hot-linked via raw.githubusercontent.",
-            "language": "HTML",
-            "stars": 0,
-            "pushedAt": "2026-12-21",
-            "url": "https://github.com/TeamDzX/myllm-assets"
           },
           {
             "name": "runfindr-assets",
